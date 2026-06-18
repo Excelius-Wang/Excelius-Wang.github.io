@@ -2,34 +2,35 @@
 layout: about
 title: about
 permalink: /
-subtitle: Research-oriented engineer exploring AI systems, evaluation, and reliability.
+subtitle: M.S. student in Software Engineering at Beijing Jiaotong University.
 profile:
   align: right
   image:
   image_circular: false
   more_info: >
-    <p>ByteDance</p>
-    <p>China</p>
+    <p>School of Software Engineering</p>
+    <p>Beijing Jiaotong University</p>
+    <p>Beijing, China</p>
 news: true
 selected_papers: false
 social: true
 ---
 
-I am a research-oriented engineer interested in building reliable AI systems and practical software tools. My current work focuses on turning ambiguous product and data problems into measurable systems, with an emphasis on evaluation, data quality, and end-to-end impact.
+I am currently an M.S. student in Software Engineering at Beijing Jiaotong University. I received my B.Eng. in Software Engineering from Nantong University.
 
-I am currently shaping my first public research direction. My interests include information retrieval, recommendation systems, model evaluation, AI reliability, and human-AI interaction.
+My interests lie in AI systems, information retrieval, recommendation systems, model evaluation, and reliable software engineering. I am particularly interested in turning practical engineering problems into measurable research questions and reproducible experiments.
 
-This website collects my research interests, selected projects, technical notes, and CV. Since I have not published a paper yet, the Publications page is hidden for now and will be added back when there is a preprint, workshop paper, or technical report worth sharing.
+This website collects my research interests, selected projects, technical notes, and CV. I have not published a paper yet, so the Publications page is hidden for now and will be added back when I have a preprint, workshop paper, or technical report worth sharing.
 
 ## Research Interests
 
-- **AI Systems and Evaluation:** practical evaluation loops, production metrics, model behavior analysis, and data-centric iteration.
+- **AI Systems and Evaluation:** practical evaluation loops, model behavior analysis, and data-centric iteration.
 - **Information Retrieval and Recommendation:** recall, ranking, relevance modeling, and user-facing quality measurement.
-- **AI Reliability:** monitoring, abnormal pattern detection, robustness, and guardrails for deployed AI systems.
-- **Human-AI Interaction:** tools that make AI outputs more inspectable, controllable, and useful in real workflows.
+- **AI Reliability:** monitoring, abnormal pattern detection, robustness, and practical guardrails for deployed systems.
+- **Software Engineering for AI:** reproducible experiments, engineering workflows, and maintainable AI applications.
 
 ## Current Focus
 
 - Reading papers related to retrieval, ranking, evaluation, and trustworthy AI systems.
-- Turning engineering work into reproducible experiments and public-facing projects.
-- Preparing a cleaner portfolio before adding publications.
+- Building small projects and notes that connect software engineering practice with research questions.
+- Preparing my first public research direction before adding formal publications.

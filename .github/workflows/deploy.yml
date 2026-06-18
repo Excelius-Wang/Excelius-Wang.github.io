@@ -1,0 +1,55 @@
+name: Deploy al-folio site
+
+on:
+  push:
+    branches:
+      - main
+      - master
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout homepage config
+        uses: actions/checkout@v4
+
+      - name: Clone al-folio
+        run: git clone --depth 1 https://github.com/alshedivat/al-folio.git site
+
+      - name: Apply overrides
+        run: |
+          rm -rf site/_posts/*
+          rm -rf site/_projects/*
+          rm -rf site/_news/*
+          rm -f site/_bibliography/papers.bib
+          cp -R overrides/. site/
+          mkdir -p site/_bibliography
+          touch site/_bibliography/papers.bib
+
+      - name: Setup Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.2.2"
+
+      - name: Install dependencies
+        working-directory: site
+        run: bundle install
+
+      - name: Build site
+        working-directory: site
+        run: |
+          pip3 install --upgrade jupyter
+          export JEKYLL_ENV=production
+          bundle exec jekyll build --config _config.yml,_config_user.yml
+          npm install -g purgecss
+          purgecss -c purgecss.config.js
+
+      - name: Deploy to gh-pages
+        uses: JamesIves/github-pages-deploy-action@v4
+        with:
+          folder: site/_site

@@ -1,0 +1,62 @@
+# Personal overrides for al-folio.
+# These values override the upstream al-folio _config.yml during deployment.
+
+title:
+first_name: Zhao
+middle_name:
+last_name: Wang
+email: zhaowang@bjtu.edu.cn
+description: >-
+  Personal academic homepage of Zhao Wang. Research interests include AI
+  systems, evaluation, information retrieval, recommendation, and reliability.
+keywords: Zhao Wang, AI systems, machine learning, evaluation, information retrieval, recommendation, reliability
+lang: en
+
+# User GitHub Pages site. Keep baseurl empty for USERNAME.github.io.
+url: https://Excelius-Wang.github.io
+baseurl:
+
+last_updated: true
+back_to_top: true
+
+# Social links
+github_username: Excelius-Wang
+linkedin_username:
+scholar_userid:
+orcid_id:
+work_url:
+contact_note: >-
+  Email is the best way to reach me.
+
+# Homepage sections
+announcements:
+  enabled: true
+  scrollable: false
+  limit: 3
+latest_posts:
+  enabled: false
+selected_papers: false
+
+# Blog and external feeds are disabled until there is real content.
+blog_name: research notes
+blog_description:
+related_blog_posts:
+  enabled: false
+external_sources: []
+
+# GitHub repository widgets
+repo_trophies:
+  enabled: false
+
+# Publications are intentionally empty for now.
+bib_search: false
+scholar:
+  last_name: [Wang]
+  first_name: [Zhao]
+
+# Optional features
+enable_darkmode: true
+enable_navbar_social: true
+enable_google_analytics: false
+enable_google_verification: false
+enable_bing_verification: false

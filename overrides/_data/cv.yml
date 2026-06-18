@@ -1,0 +1,56 @@
+- title: General Information
+  type: map
+  contents:
+    - name: Full Name
+      value: Zhao Wang
+    - name: Email
+      value: zhaowang@bjtu.edu.cn
+    - name: GitHub
+      value: <a href="https://github.com/Excelius-Wang">Excelius-Wang</a>
+
+- title: Experience
+  type: time_table
+  contents:
+    - title: Research-oriented Engineer
+      institution: ByteDance
+      year: Present
+      description:
+        - Work on AI systems, data quality, and evaluation-driven product iteration.
+        - Translate ambiguous product and model-quality problems into measurable systems.
+
+- title: Education
+  type: time_table
+  contents:
+    - title: M.S. Student in Software Engineering
+      institution: School of Software Engineering, Beijing Jiaotong University
+      year: 2024 - 2027
+      description:
+        - Graduate study in Software Engineering.
+    - title: B.Eng. in Software Engineering
+      institution: School of Artificial Intelligence and Computer Science, Nantong University
+      year: 2018 - 2023
+      description:
+        - Undergraduate study in Software Engineering.
+
+- title: Research Interests
+  type: nested_list
+  contents:
+    - title: AI Systems and Evaluation
+      items:
+        - Model behavior analysis, data-centric iteration, and production evaluation loops.
+    - title: Information Retrieval and Recommendation
+      items:
+        - Recall, ranking, relevance modeling, and user-facing quality metrics.
+    - title: AI Reliability
+      items:
+        - Monitoring, abnormal pattern detection, robustness, and practical guardrails.
+
+- title: Selected Projects
+  type: time_table
+  contents:
+    - title: Academic Homepage
+      year: 2026
+      description: A public academic homepage built with GitHub Pages and al-folio.
+    - title: Research Notes
+      year: Ongoing
+      description: Paper notes and experiment writeups will be added as they mature.
